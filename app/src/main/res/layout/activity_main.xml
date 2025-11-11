@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/editText_input"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="@string/inputHint"
+        android:minLines="4"
+        android:gravity="top|start"
+        android:scrollbars="vertical"/>
+    
+    <EditText
+        android:id="@+id/editText_key"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/keyHint"
+        android:inputType="numberSigned"/>
+    
+    <Button
+        android:id="@+id/button_process"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/processBtnText"/>
+    
+    <TextView
+        android:id="@+id/textView_output"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/outputText"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textIsSelectable="true"
+        android:scrollbars="vertical"/>
+</LinearLayout>

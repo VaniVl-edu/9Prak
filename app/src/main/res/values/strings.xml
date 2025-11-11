@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">9Prak</string>
+    <string name="inputHint">Введите текст для обработки</string>
+    <string name="keyHint">Введите ключ для сдвига К (число)</string>
+    <string name="processBtnText">Выполнить (Шифрование)</string>
+    <string name="outputText">Результат</string>
+    <string name="menuEncryptText">Переключить на Шифрование</string>
+    <string name="menuDecryptText">Переключить на Дешифрование</string>
+</resources>
